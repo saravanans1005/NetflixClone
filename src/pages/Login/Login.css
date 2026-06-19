@@ -1,0 +1,181 @@
+.login{
+    height:100vh;
+    background-image: linear-gradient(#0000007e, #0000007e), url(/background.jpg);
+    padding: 20px 8px;
+}
+.login {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* dark overlay over background */
+.login::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+/* ── LOGO ── */
+.login-logo {
+  position: relative;
+  z-index: 1;
+  width: 148px;
+  margin: 30px 0 0 0;
+  align-self: flex-start;
+  margin-left: 4%;
+}
+
+/* ── FORM CARD ── */
+.login-form {
+  position: relative;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 4px;
+  padding: 60px 68px 40px;
+  width: 100%;
+  max-width: 450px;
+  margin-top: 60px;
+}
+
+.login-form h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 28px;
+}
+
+/* ── INPUTS ── */
+.login-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 16px 20px;
+  background: #333;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+  transition: background 0.2s ease;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus {
+  background: #454545;
+}
+
+.login-form input::placeholder {
+  color: #8c8c8c;
+}
+
+/* ── SUBMIT BUTTON ── */
+.login-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 8px;
+  background: #e50914;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  letter-spacing: 0.02em;
+}
+
+.login-btn:hover {
+  background: #f6121d;
+}
+
+/* ── REMEMBER ME + NEED HELP ── */
+.form-help {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.remember input[type="checkbox"] {
+  accent-color: #b3b3b3;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.remember label {
+  font-size: 13px;
+  color: #b3b3b3;
+  cursor: pointer;
+}
+
+.need-help {
+  font-size: 13px;
+  color: #b3b3b3;
+  cursor: pointer;
+  margin: 0;
+}
+
+.need-help:hover {
+  text-decoration: underline;
+}
+
+/* ── SIGN UP SWITCH ── */
+.form-switch {
+  margin-top: 40px;
+}
+
+.form-switch p {
+  font-size: 16px;
+  color: #b3b3b3;
+  margin-bottom: 14px;
+}
+
+.form-switch span {
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.form-switch span:hover {
+  text-decoration: underline;
+}
+
+/* ── RECAPTCHA NOTE ── */
+.recaptcha {
+  font-size: 13px !important;
+  color: #8c8c8c !important;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 560px) {
+  .login-form {
+    padding: 40px 24px 30px;
+    margin-top: 40px;
+    border-radius: 0;
+  }
+
+  .login-form h1 {
+    font-size: 26px;
+  }
+}
